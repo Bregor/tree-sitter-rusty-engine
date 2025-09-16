@@ -1,0 +1,196 @@
+[
+  {
+    "type": "close_tag",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "command",
+    "named": true,
+    "fields": {
+      "body": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "command_body",
+            "named": true
+          }
+        ]
+      },
+      "close": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "close_tag",
+            "named": true
+          }
+        ]
+      },
+      "open": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "open_tag",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "open_tag",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "command",
+          "named": true
+        },
+        {
+          "type": "text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "%>",
+    "named": false
+  },
+  {
+    "type": "-%>",
+    "named": false
+  },
+  {
+    "type": "<%",
+    "named": false
+  },
+  {
+    "type": "<%*",
+    "named": false
+  },
+  {
+    "type": "<%*+",
+    "named": false
+  },
+  {
+    "type": "<%*+-",
+    "named": false
+  },
+  {
+    "type": "<%*+_",
+    "named": false
+  },
+  {
+    "type": "<%*-",
+    "named": false
+  },
+  {
+    "type": "<%*-+",
+    "named": false
+  },
+  {
+    "type": "<%*_",
+    "named": false
+  },
+  {
+    "type": "<%*_+",
+    "named": false
+  },
+  {
+    "type": "<%+",
+    "named": false
+  },
+  {
+    "type": "<%+*",
+    "named": false
+  },
+  {
+    "type": "<%+*-",
+    "named": false
+  },
+  {
+    "type": "<%+*_",
+    "named": false
+  },
+  {
+    "type": "<%+-",
+    "named": false
+  },
+  {
+    "type": "<%+-*",
+    "named": false
+  },
+  {
+    "type": "<%+_",
+    "named": false
+  },
+  {
+    "type": "<%+_*",
+    "named": false
+  },
+  {
+    "type": "<%-",
+    "named": false
+  },
+  {
+    "type": "<%-*",
+    "named": false
+  },
+  {
+    "type": "<%-*+",
+    "named": false
+  },
+  {
+    "type": "<%-+",
+    "named": false
+  },
+  {
+    "type": "<%-+*",
+    "named": false
+  },
+  {
+    "type": "<%_",
+    "named": false
+  },
+  {
+    "type": "<%_*",
+    "named": false
+  },
+  {
+    "type": "<%_*+",
+    "named": false
+  },
+  {
+    "type": "<%_+",
+    "named": false
+  },
+  {
+    "type": "<%_+*",
+    "named": false
+  },
+  {
+    "type": "_%>",
+    "named": false
+  },
+  {
+    "type": "command_body",
+    "named": true
+  },
+  {
+    "type": "text",
+    "named": true
+  }
+]

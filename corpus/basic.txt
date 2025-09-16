@@ -1,0 +1,203 @@
+=== Interpolation ===
+Hello <% tp.date.now() %>!
+---
+(source_file
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text))
+
+=== Execution + trim + dynamic ===
+<%*- if (true) { -%>
+Body
+<%* } -%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Simple text ===
+Just plain text without any commands.
+---
+(source_file
+  (text))
+
+=== Multiple commands ===
+Start <% value1 %> middle <% value2 %> end
+---
+(source_file
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text))
+
+=== Empty command ===
+Before <%> after
+---
+(source_file
+  (text)
+  (command
+    (open_tag)
+    (close_tag))
+  (text))
+
+=== Execution flag ===
+<%* console.log("test") %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Dynamic flag ===
+<%+ tp.file.title %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Leading trim dash ===
+<%-   trimmed   %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Leading trim underscore ===
+<%_   trimmed   %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Trailing trim dash ===
+<%   trimmed   -%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Trailing trim underscore ===
+<%   trimmed   _%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Execution with leading trim ===
+<%*- if (condition) { -%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Dynamic with trailing trim ===
+<%+ value _%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== All flags combined ===
+<%*+- complex expression -%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Mixed order flags ===
+<%+*_ another expression _%>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Nested angle brackets ===
+<% if (x < y && y > z) { return a < b; } %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Percent signs in body ===
+<% "100% complete" %>
+---
+(source_file
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag)))
+
+=== Complex real-world example ===
+Title: <%+ tp.file.title %>
+
+<%*- if (tp.file.folder) { -%>
+Folder: <% tp.file.folder %>
+<%* } -%>
+
+Created: <% tp.date.now() %>
+---
+(source_file
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text)
+  (command
+    (open_tag)
+    (command_body)
+    (close_tag))
+  (text))
