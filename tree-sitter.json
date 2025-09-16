@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "rusty_engine",
+      "camelcase": "RustyEngine",
+      "title": "RustyEngine",
+      "scope": "source.rusty_engine",
+      "file-types": [
+        "md"
+      ],
+      "injection-regex": "^rusty_engine$",
+      "class-name": "TreeSitterRustyEngine"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "A Javascript templating engine in WASM. Used in Templater for Obsidian ",
+    "authors": [
+      {
+        "name": "Maxim Filatov",
+        "email": "pipopolam@gmail.com",
+        "url": "https://github.com/Bregor"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Bregor/rusty_engine"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
